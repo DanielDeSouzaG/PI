@@ -1,0 +1,145 @@
+    body {
+      background-color: #f5f7fa;
+      font-family: 'Segoe UI', Roboto, sans-serif;
+    }
+    .navbar-brand {
+      font-weight: bold;
+      color: #1e3c5c !important;
+    }
+    .hero {
+      background: linear-gradient(135deg, #1e3c5c, #2a5a8c);
+      color: white;
+      padding: 3rem 1rem;
+      border-radius: 0 0 2rem 2rem;
+      margin-bottom: 2rem;
+    }
+    .card {
+      border: none;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .btn-ada {
+      background-color: #2a5a8c;
+      color: white;
+      border-radius: 2rem;
+      padding: 0.5rem 1.5rem;
+    }
+    .btn-ada:hover {
+      background-color: #1e3c5c;
+      color: white;
+    }
+    .quiz-card {
+      background-color: #e9f0f5;
+      border-left: 8px solid #2a5a8c;
+    }
+    footer {
+      background-color: #1e3c5c;
+      color: white;
+      margin-top: 3rem;
+      padding: 1.5rem 0;
+    }
+    .img-historia {
+      max-height: 400px;
+      object-fit: cover;
+      border-radius: 1rem;
+      width: 100%;
+    }
+
+        .img-fluid {
+      max-height: 550px;
+      object-fit: cover;
+      border-radius: 1rem;
+      width: 100%;
+    }
+    
+    /* ==========================================
+   SISTEMA DE PROGRAMAÇÃO EM BLOCOS (DESAFIO)
+   ========================================== */
+
+/* Containers de Arrastar e Soltar */
+.banco-blocos {
+  min-height: 120px;
+  background-color: #e2e8f0;
+  transition: background-color 0.2s;
+}
+
+.area-construcao {
+  min-height: 200px;
+  background-color: #f8fafc;
+  transition: background-color 0.2s;
+}
+
+/* O design visual dos blocos individuais */
+.bloco-programacao {
+  background-color: #0d6efd; /* Azul padrão do Bootstrap */
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: grab;
+  font-weight: 600;
+  font-size: 14px;
+  user-select: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  border-left: 5px solid #0a58ca; /* Realce lateral estilo Scratch */
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+/* Mudança visual quando blocos de controle (Se/Enquanto) são gerados */
+.bloco-controle {
+  background-color: #6f42c1; /* Roxo do Bootstrap */
+  border-left: 5px solid #563d7c;
+}
+
+/* Estado de clique ativo para arrastar */
+.bloco-programacao:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+  opacity: 0.8;
+}/* ==========================================
+   SISTEMA DE PROGRAMAÇÃO EM BLOCOS (DESAFIO)
+   ========================================== */
+
+/* Containers de Arrastar e Soltar */
+.banco-blocos {
+  min-height: 120px;
+  background-color: #e2e8f0;
+  transition: background-color 0.2s;
+}
+
+.area-construcao {
+  min-height: 200px;
+  background-color: #f8fafc;
+  transition: background-color 0.2s;
+}
+
+/* O design visual dos blocos individuais */
+.bloco-programacao {
+  background-color: #0d6efd; /* Azul padrão do Bootstrap */
+  color: white;
+  padding: 10px 14px;
+  border-radius: 6px;
+  cursor: grab;
+  font-weight: 600;
+  font-size: 14px;
+  user-select: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  border-left: 5px solid #0a58ca; /* Realce lateral estilo Scratch */
+  transition: transform 0.1s, background-color 0.2s;
+}
+
+/* Mudança visual quando blocos de controle (Se/Enquanto) são gerados */
+.bloco-controle {
+  background-color: #6f42c1; /* Roxo do Bootstrap */
+  border-left: 5px solid #563d7c;
+}
+
+/* Estado de clique ativo para arrastar */
+.bloco-programacao:active {
+  cursor: grabbing;
+  transform: scale(0.98);
+  opacity: 0.8;
+}

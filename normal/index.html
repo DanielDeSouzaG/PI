@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ada Lovelace - A Primeira Programadora</title>
+  <!-- Bootstrap 5 CSS + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg bg-white shadow-sm">
+  <div class="container">
+    <a class="navbar-brand" href="#">
+      <i class="bi bi-pc-display"></i> Ada Lovelace
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button> 
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#ada">Ada Lovelace</a></li>
+        <li class="nav-item"><a class="nav-link" href="#maquina">Máquina Analítica</a></li>
+        <li class="nav-item"><a class="nav-link" href="#algoritmo">Algoritmo</a></li>
+        <li class="nav-item"><a class="nav-link" href="#logica">Lógica</a></li>
+        <li class="nav-item"><a class="nav-link" href="#desafio">Desafio</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero text-center">
+  <div class="container">
+    <h1 class="display-5 fw-bold"> Ada Lovelace </h1>
+    <p class="lead">A primeira programadora da história e a Máquina Analítica – o primeiro computador do mundo</p>
+    <p class="mt-3"><i class="bi bi-calculator"></i> Matemática • Lógica • Criatividade</p>
+  </div>
+</div>
+
+<main class="container">
+
+  <!-- SEÇÃO 1: ADA LOVELACE (Biografia detalhada) -->
+  <section id="ada" class="mb-5">
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <h2 class="fw-bold"><i class="bi bi-person-badge"></i> Quem foi Ada Lovelace?</h2>
+        <p><strong>Augusta Ada Byron King, Condessa de Lovelace</strong> (1815–1852), foi uma matemática e escritora inglesa. Filha do poeta Lord Byron, sua mãe incentivou os estudos em matemática e lógica para afastá-la da "loucura poética".</p>
+        <p>Ada viveu no século XIX, em uma época em que as mulheres raramente tinham acesso à educação científica. Apesar disso, tornou-se amiga e colaboradora de <strong>Charles Babbage</strong>, um inventor que projetou a <strong>Máquina Analítica</strong> – considerada o primeiro conceito de computador da história.</p>
+        <p>Ada foi além: ela percebeu que a máquina não servia apenas para calcular números, mas também para manipular símbolos e executar sequências de instruções. Em 1843, ela publicou um artigo com notas detalhadas, incluindo uma tabela de passos (algoritmo) para a Máquina Analítica calcular os <strong>números de Bernoulli</strong>. Esse algoritmo é reconhecido como o <strong>primeiro programa de computador</strong> da história.</p>
+        <p> Por isso, Ada Lovelace é chamada de <strong>“a primeira programadora do mundo”</strong>.</p>
+      </div>
+      <div class="col-md-5 text-center">
+        <img src="https://cdn-wcsm.alura.com.br/2025/04/imagem1-15.png" class="img-fluid rounded" alt="Ilustração de Ada Lovelace">
+        <p class="text-muted small mt-2">Ada Lovelace (representação artística)</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 2: MÁQUINA ANALÍTICA -->
+  <section id="maquina" class="mb-5">
+    <h2 class="fw-bold"><i class="bi bi-gear-wide-connected"></i> A Máquina Analítica</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card p-3">
+          <p><strong>Charles Babbage</strong> (1791–1871) projetou a Máquina Analítica por volta de 1837. Ela nunca foi construída totalmente na época por limitações tecnológicas, mas o projeto já continha conceitos que só seriam usados em computadores modernos mais de 100 anos depois.</p>
+          <ul>
+            <li><strong>Unidade Aritmética</strong> (como a ULA de hoje)</li>
+            <li><strong>Memória</strong> para armazenar números</li>
+            <li><strong>Dispositivo de entrada/saída</strong> (cartões perfurados)</li>
+            <li><strong>Controle de fluxo</strong> (saltos condicionais e laços)</li>
+          </ul>
+          <p>Ada Lovelace foi uma das poucas pessoas que entenderam todo o potencial da máquina. Enquanto Babbage via a máquina como uma calculadora avançada, Ada enxergou que ela poderia criar música, arte e processar qualquer coisa representável por símbolos.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-3 bg-light">
+          <h5><i class="bi bi-image"></i> Como seria?</h5>
+          <img src="https://cdn-wcsm.alura.com.br/2025/04/imagem3-9.png" class="img-historia rounded" alt="Máquina Analítica ilustrativa">
+          <p class="small mt-2">Máquina Analítica</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 3: ALGORITMO (Introdução a Algoritmos) -->
+  <section id="algoritmo" class="mb-5">
+    <h2 class="fw-bold"><i class="bi bi-diagram-3"></i> O que é um algoritmo?</h2>
+    <div class="row">
+      <div class="col-md-6">
+        <div class="card p-3">
+          <p>Algoritmo é uma <strong>sequência finita de passos</strong> para resolver um problema ou realizar uma tarefa. É como uma <strong>receita de bolo</strong> ou as instruções para <strong>montar um brinquedo</strong>.</p>
+          <p>Ada Lovelace criou o primeiro algoritmo da história pensando em uma máquina. Veja um exemplo simples de algoritmo em <strong>pseudocódigo</strong> (linguagem parecida com português):</p>
+          <pre class="bg-light p-3 rounded">
+1. Início
+2. Escreva "Digite um número"
+3. Leia número
+4. Se número for maior que 10:
+      Escreva "Grande"
+   Senão:
+      Escreva "Pequeno"
+5. Fim</pre>
+          <p>Esse tipo de sequência com decisões (SE... SENÃO) é o que Ada usou em seu algoritmo para a Máquina Analítica.</p>
+        </div>
+      </div>
+      <div class="col-md-6">
+        <div class="card p-3 bg-light">
+          <h5><i class="bi bi-pencil"></i> Atividade</h5>
+          <p>Escreva um algoritmo simples de <strong>3 a 5 passos</strong> para uma tarefa do seu dia a dia (ex: escovar os dentes, ligar o computador, fazer um lanche).</p>
+          <textarea class="form-control" rows="4" placeholder="1. ... 2. ... 3. ..."></textarea>
+          <button class="btn btn-ada mt-2" onclick="alert('Excelente! Você está pensando como uma programadora ou programador!')">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 4: LÓGICA E MATEMÁTICA (Matemática Discreta + Básica) -->
+  <section id="logica" class="mb-5">
+    <h2 class="fw-bold"><i class="bi bi-calculator-fill"></i> Lógica e Matemática com Ada</h2>
+    <div class="row">
+      <div class="col-md-5">
+        <div class="card quiz-card p-3">
+          <h5><i class="bi bi-question-diamond"></i> Teste seu raciocínio lógico</h5>
+          <p>Responda V (verdadeiro) ou F (falso):</p>
+          <ul class="list-unstyled" id="quiz">
+            <li class="mb-2">1. Ada Lovelace viveu no século XX. 
+              <br><button class="btn btn-sm btn-outline-primary" onclick="feedbackQuiz(1, false)">V</button>
+              <button class="btn btn-sm btn-outline-danger" onclick="feedbackQuiz(1, true)">F</button>
+              <span id="q1-feedback"></span>
+            </li>
+            <li class="mb-2">2. A Máquina Analítica precisava de eletricidade para funcionar. 
+              <br><button class="btn btn-sm btn-outline-primary" onclick="feedbackQuiz(2, false)">V</button>
+              <button class="btn btn-sm btn-outline-danger" onclick="feedbackQuiz(2, true)">F</button>
+              <span id="q2-feedback"></span>
+            </li>
+            <li class="mb-2">3. Ada escreveu o primeiro algoritmo para ser executado por uma máquina. 
+              <br><button class="btn btn-sm btn-outline-primary" onclick="feedbackQuiz(3, true)">V</button>
+              <button class="btn btn-sm btn-outline-danger" onclick="feedbackQuiz(3, false)">F</button>
+              <span id="q3-feedback"></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-md-7">
+        <div class="card p-3">
+          <h5><i class="bi bi-table"></i> Tabela verdade (conceito)</h5>
+          <p>Na lógica, usamos operadores como <strong>E</strong> e <strong>OU</strong>. Exemplo: <br>
+          Se "Hoje é segunda-feira" é V e "Está chovendo" é F, então a afirmação "Hoje é segunda-feira E está chovendo" é <strong>Falsa</strong>.</p>
+          <button class="btn btn-outline-secondary" onclick="alert('Resposta: Falso. No E, as duas precisam ser verdadeiras.')">Ver explicação</button>
+          <hr>
+          <p><strong>Matemática básica:</strong> Ada usava proporções e contagens para descrever como a Máquina Analítica repetiria operações. Se a máquina fizesse 2 somas por segundo, quantas somas faria em 1 minuto? <button class="btn btn-link" onclick="alert('120 somas!')">Resposta</button></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO 5: VOCÊ É UM PROGRAMADOR! (Produto interdisciplinar) -->
+ <section id="desafio" class="mb-5">
+    <div class="card p-4 shadow-sm border-0">
+      <div class="d-flex justify-content-between align-items-center border-bottom pb-2 mb-3">
+        <h2 class="fw-bold m-0"><i class="bi bi-code-slash"></i> Desafio final – Organise o pseudocódigo</h2>
+        <span class="badge bg-primary fs-6 py-2 px-3" id="label-nivel">Nível 1/3</span>
+      </div>
+
+      <p class="lead fs-6" id="instrucao-nivel">Carregando instruções...</p>
+
+      <div class="row">
+        <div class="col-md-5 mb-4 mb-md-0">
+          <div class="card h-100 bg-light border-0">
+            <div class="card-body">
+              <h5 class="card-title fs-6 fw-bold mb-3"><i class="bi bi-box"></i>Blocos</h5>
+              <div class="banco-blocos d-flex flex-wrap gap-2 p-2 rounded" id="banco" ondrop="soltar(event)" ondragover="permitirSoltar(event)">
+                </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-7">
+          <div class="card h-100 border-primary" style="border-style: dashed !important; border-width: 2px !important;">
+            <div class="card-body d-flex flex-column">
+              <h5 class="card-title fs-6 fw-bold text-primary mb-3"><i class="bi bi-puzzle"></i> Área de Construção (Arraste aqui)</h5>
+              <div class="area-construcao d-flex flex-column gap-2 p-2 rounded flex-grow-1" id="construcao" ondrop="soltar(event)" ondragover="permitirSoltar(event)">
+                </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row mt-4">
+        <div class="col-12 text-end">
+          <button class="btn btn-success btn-lg px-5 fw-bold shadow-sm" onclick="verificarAlgoritmo()">
+            Testar Algoritmo <i class="bi bi-rocket-takeoff-fill ms-1"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container text-center py-4">
+    <p class="mb-1"><i class="bi bi-c-circle"></i> Projeto Integrador – Licenciatura em Computação – UEA</p>
+    <p class="text-muted small">Conteúdo baseado na história de Ada Lovelace e na Máquina Analítica.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
+</main>
+
+<footer>
+  <div class="container text-center">
+    <p><i class="bi bi-c-circle"></i> Projeto Integrador – Licenciatura em Computação – UEA</p>
+    <p>Conteúdo baseado na história de Ada Lovelace e na Máquina Analítica.</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
